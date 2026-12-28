@@ -1,3 +1,5 @@
+![](https://avatars.githubusercontent.com/u/342937979?v=4)
+
 #CV
 ###1. Имя и фамилия
 Белкин Денис
